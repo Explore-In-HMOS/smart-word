@@ -1,4 +1,4 @@
-> **Note:** To access all shared projects, get information about environment setup, and view other guides, please visit [Explore-In-HMOS-Wearable Index](https://github.com/Explore-In-HMOS-Wearable/hmos-index).
+> **Note:** To access all shared projects, get information about environment setup, and view other guides, please visit [Explore-In-HMOS Index](https://github.com/Explore-In-HMOS/hmos-index).
 
 # Smart Word
 Smart Word is a minimalist daily vocabulary suggestion app built with ArkTS and ArkUI, optimized for HarmonyOS smartwatches and smart devices. It delivers five new words every day through interactive and actionable notifications, helping users expand their vocabulary effortlessly.
